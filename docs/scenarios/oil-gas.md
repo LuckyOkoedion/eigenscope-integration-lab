@@ -236,4 +236,4 @@ Once your local tests pass, deploy the production OT clients documented on [Eige
 - **Inductive Automation Ignition SCADA Module (`.modl`) & Sparkplug B UNS Filter:** [`ignition-scada-uns-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/ignition-scada-uns-kit.zip)
 - **Cognite Data Fusion (CDF) & AVEVA PI Vision ISV Connector:** [`industrial-historian-cdf-pi-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/industrial-historian-cdf-pi-kit.zip)
 - **Purdue Level 3.5 Air-Gapped OT DMZ Systemd & SIS Proposal Kit:** [`oil-gas-ot-dmz-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/oil-gas-ot-dmz-kit.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

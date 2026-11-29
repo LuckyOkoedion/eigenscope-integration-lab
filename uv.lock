@@ -469,7 +469,7 @@ wheels = [
 
 [[package]]
 name = "eigenscope-integration-lab"
-version = "0.3.2"
+version = "0.3.3"
 source = { editable = "." }
 
 [package.optional-dependencies]
@@ -555,7 +555,7 @@ requires-dist = [
     { name = "cryptography", marker = "extra == 'oil-gas'", specifier = ">=50,<51" },
     { name = "cryptography", marker = "extra == 'tools'", specifier = ">=50,<51" },
     { name = "eigenscope-integration-lab", extras = ["robotics", "telecom", "provider", "tools", "live", "oil-gas", "healthcare", "multimodal", "rag"], marker = "extra == 'all'" },
-    { name = "eigenscope-sdk", marker = "extra == 'live'", specifier = "==0.2.18" },
+    { name = "eigenscope-sdk", marker = "extra == 'live'", specifier = "==0.2.19" },
     { name = "httpx", marker = "extra == 'healthcare'", specifier = ">=0.28,<1" },
     { name = "httpx", marker = "extra == 'provider'", specifier = ">=0.28,<1" },
     { name = "httpx", marker = "extra == 'rag'", specifier = ">=0.28,<1" },
@@ -587,11 +587,11 @@ dev = [
 
 [[package]]
 name = "eigenscope-sdk"
-version = "0.2.18"
+version = "0.2.19"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d8/ab/a5da6525d8717da1b62d24e7cf4e39a3a282deaddab48fc49673d72c8611/eigenscope_sdk-0.2.18.tar.gz", hash = "sha256:89225f012e5b57f6a360769eff985a560fed97340b0e7fb0203e75831fa82c09", size = 66013, upload-time = "2026-11-24T00:54:35.246Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/71/abd52039a5f0045ef1a59e49aa91ff6bf56b0f2745f07cbb22087382ab6b/eigenscope_sdk-0.2.19.tar.gz", hash = "sha256:b6cd27ee42fba9a24565cb372daacd67f5b9e6bf206220d307a3b3eb6a2587a1", size = 66011, upload-time = "2026-11-26T03:44:08.799Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/af/f891bc80d47582067b69c3a53d67a81f36b37a2ca2c52a77ee817e045d7d/eigenscope_sdk-0.2.18-py3-none-any.whl", hash = "sha256:388685e7757ffed6b04ff1a8946aca6a1a026b5742a671f03e8b9ae085e90bed", size = 70453, upload-time = "2026-11-24T00:54:34.141Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/b6/450d7624e210e2a6710363587730c4c425680d5ba10e3d420380fb736c1d/eigenscope_sdk-0.2.19-py3-none-any.whl", hash = "sha256:4c809bb386831e5c4dbff4d26ab9026b9f4a8a86edf474b18b347b7270162175", size = 70449, upload-time = "2026-11-26T03:44:07.726Z" },
 ]
 
 [[package]]

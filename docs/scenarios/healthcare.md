@@ -105,4 +105,4 @@ Deploy EigenScope inside clinical workflows and hospital VPCs under `HEALTHCARE_
 - **SMART on FHIR v2 Clinician EHR App (Epic Showroom & Oracle Health CODE):** [`healthcare-smart-on-fhir-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/healthcare-smart-on-fhir-kit.zip)
 - **HIPAA VPC Helm, Terraform PrivateLink/PSC & FHIR R4 / DICOM / Audio Workers:** [`healthcare-vpc-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/healthcare-vpc-kit.zip)
 - **Clinician Browser Shield Extension (Chrome, Edge, Firefox & Safari):** [`browser-extension.zip`](https://eigenscope.guardianai.network/downloads/kits/browser-extension.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

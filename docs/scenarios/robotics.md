@@ -157,4 +157,4 @@ Deploy EigenScope on ROS 2 AMR fleets and NVIDIA Physical AI workstations under 
 - **Product blueprint:** [EigenScope Robotics & Physical AI Guide](https://eigenscope.guardianai.network/guide/robotics)
 - **Official ROS 2 Humble/Jazzy Fleet, SROS2 & Jetson Kit:** [`robotics-ros2-fleet-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/robotics-ros2-fleet-kit.zip)
 - **NVIDIA Partner Network — Isaac ROS / NIM Guardrail & Isaac Sim Extension Kit:** [`nvidia-isaac-nim-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/nvidia-isaac-nim-kit.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

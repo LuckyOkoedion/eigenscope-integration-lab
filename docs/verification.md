@@ -29,7 +29,7 @@ The tested versions are Open5GS **2.8.0-48-gf87da61**, UERANSIM **3.2.6** and Mo
 
 ## SDK/API testing
 
-Run `eigenscope-lab live` to test your configured EigenScope service with the published sample cases. Python covers coding, tool output, telecom, robotics, Oil & Gas, email, Unicode and workbench controls; the TypeScript example covers coding, telecom, robotics and Oil & Gas. The result contains individual checks and timing fields.
+Run `eigenscope-lab live` to test your configured EigenScope service with the published sample cases. Python covers **11** text workflows (`coding`, `tools`, `telecom`, `robotics`, `oil-gas`, `healthcare`, `legal`, `finance`, `email`, `unicode`, `provider`), **9** workbench controls, **3** multimodal workflows (`audio`, `image`, `video`), and **2** RAG pipelines (`rag-http`, `rag-sdk`)—plus **18** opt-in zero-tag privacy prompts via `--case challenges`. The TypeScript example (`typescript/examples/live.ts`) covers **8** text/RAG SDK cases (`coding`, `telecom`, `robotics`, `oil-gas`, `healthcare`, `legal`, `finance`, `rag-sdk`), alongside `multimodal-live.ts` for `/v1/media` HTTP checks. The result contains individual checks and timing fields.
 
 The local simulator results above verify the lab's engines and integrations. Hosted-service results are generated separately for your selected SDK and deployment. Keep them in the ignored `results/` directory and review them before sharing. See [live testing](live-testing.md) and [SDK versions](sdk-snapshots.md).
 

@@ -94,9 +94,14 @@ HTTP endpoints with receipt-envelope consistency checks.
 
 ## Production distribution clients
 
-Deploy two-axis SIR + task-subspace RAG quarantine in production alongside document suite integrations:
+Deploy two-axis SIR + task-subspace RAG quarantine in production across all **12** native RAG & enterprise pipeline clients alongside document suite integrations:
 
 - **Product blueprint:** [EigenScope RAG Retrieval Defense](https://eigenscope.guardianai.network/rag)
-- **RAG Production Retrieval Defense Gate Kit (Helm + Worker):** [`rag-production-gate-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/rag-production-gate-kit.zip)
-- **Document Source Add-ins:** [`m365-unified-addin.zip`](https://eigenscope.guardianai.network/downloads/kits/m365-unified-addin.zip) and [`google-workspace-addon.zip`](https://eigenscope.guardianai.network/downloads/kits/google-workspace-addon.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **RAG Production Retrieval Defense Gate Kit (Helm + Worker + 12 Native Clients):** [`rag-production-gate-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/rag-production-gate-kit.zip)
+- **12 Native RAG & Pipeline Clients:**
+  - Python: `langchain-eigenscope`, `llama-index-postprocessor-eigenscope`, `eigenscope-haystack`, `eigenscope-dify-plugin`
+  - TypeScript / Automation: `@eigenscope/langchain`, `n8n-nodes-eigenscope`
+  - Enterprise Java & C#: [`enterprise-sdks-java-dotnet-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/enterprise-sdks-java-dotnet-kit.zip) (`network.guardianai:eigenscope-spring-ai-rag:0.2.19`, `EigenScope.SemanticKernel`)
+  - Cloud Managed RAG & Data Lakes: AWS Bedrock Knowledge Bases Lambda guard, Azure AI Search + Copilot Studio connector, Databricks Unity Catalog + Vector Search (`finance-banking-kit.zip`), Snowflake Cortex Search UDTF + Native App ([`finance-banking-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/finance-banking-kit.zip))
+- **Document Source Add-ins & Browsers:** [`m365-unified-addin.zip`](https://eigenscope.guardianai.network/downloads/kits/m365-unified-addin.zip) (Word, Outlook, Excel), [`word-addin-m365.zip`](https://eigenscope.guardianai.network/downloads/kits/word-addin-m365.zip), [`google-workspace-addon.zip`](https://eigenscope.guardianai.network/downloads/kits/google-workspace-addon.zip) (Docs, Sheets, Gmail), and [`browser-extension.zip`](https://eigenscope.guardianai.network/downloads/kits/browser-extension.zip) (Chrome, Edge, Firefox & Safari)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

@@ -59,4 +59,4 @@ Deploy EigenScope across law-firm DMS repositories, M&A virtual data rooms, and 
 - **Google Workspace Add-on (Docs, Gmail, Sheets):** [`google-workspace-addon.zip`](https://eigenscope.guardianai.network/downloads/kits/google-workspace-addon.zip)
 - **Enterprise VDR Browser Extension (Chrome, Edge, Firefox & Safari):** [`browser-extension.zip`](https://eigenscope.guardianai.network/downloads/kits/browser-extension.zip)
 - **SharePoint / S3 Legal Deal Room Batch Kit:** [`legal-dealroom-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/legal-dealroom-kit.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

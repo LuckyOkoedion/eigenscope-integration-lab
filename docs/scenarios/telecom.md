@@ -147,4 +147,4 @@ Deploy EigenScope across Tier-1 O-RAN RICs, CAMARA APIs, and 5G/6G MEC clusters 
 - **Product blueprint:** [EigenScope 5G-Advanced & 6G Telecom Guide](https://eigenscope.guardianai.network/guide/telecom)
 - **O-RAN Non-RT RIC rApp (Ericsson EIAP / Nokia SMO), GSMA CAMARA & AI-RAN Kit:** [`telecom-oran-rapp-camara-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/telecom-oran-rapp-camara-kit.zip)
 - **Telecom O-RAN MEC OpenShift / ArgoCD CNF & Near-RT RIC xApp Kit:** [`telecom-oran-mec-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/telecom-oran-mec-kit.zip)
-- **Full Distribution Hub:** [All 24 EigenScope Integrations & Kits](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)
+- **Full Distribution Hub:** [All 25 Downloadable Kits (24 Store Listings)](https://eigenscope.guardianai.network/integrations) · [Package Registry](https://eigenscope.guardianai.network/registry)

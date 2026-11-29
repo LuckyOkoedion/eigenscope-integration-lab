@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3 — 2026-11-29
+
+- Upgrade Python, TypeScript, Wasm, CLI, MCP, and IDE SDK pins and documentation to official **0.2.19** releases (`eigenscope-sdk==0.2.19`, `@eigenscope/sdk@0.2.19`, `@eigenscope/orthocore-wasm@0.2.19`, `@eigenscope/mcp-server@0.2.19`, `@eigenscope/init@0.2.19`, `@eigenscope/pi-firewall@0.2.19`) across Python (`uv.lock`) and TypeScript (`package-lock.json`) lockfiles.
+- Update Maven Java coordinates in docs to `network.guardianai:eigenscope-sdk:0.2.19` and `network.guardianai:eigenscope-spring-ai-rag:0.2.19` alongside `EigenScope.Sdk` v`0.2.19` (`SeparationPolicy.UntrustedToolIpiFirewall`).
+- Surface `meta-muse-kit.zip`, all **12** native RAG & enterprise pipeline clients (`rag-production-gate-kit.zip`), and Productivity staff tools (Chrome, Edge, Firefox, Safari, Microsoft 365 Unified, Word Add-in, Google Workspace) across `README.md`, `docs/scenarios/rag.md`, and the web dashboard (`index.html` / `app.js`), clarify **25 downloadable kits (24 store listings)**, and update `docs/verification.md` live scenario counts.
+
 ## 0.3.2 — 2026-11-23
 
 - Upgrade Python, TypeScript, Wasm, CLI, MCP, and IDE SDK pins and documentation to official **0.2.18** releases (`eigenscope-sdk==0.2.18`, `@eigenscope/sdk@0.2.18`, `@eigenscope/orthocore-wasm@0.2.18`, `@eigenscope/mcp-server@0.2.18`, `@eigenscope/init@0.2.18`, `@eigenscope/pi-firewall@0.2.18`) across Python (`uv.lock`) and TypeScript (`package-lock.json`) lockfiles.

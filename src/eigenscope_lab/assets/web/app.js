@@ -266,8 +266,8 @@ const PRODUCTION_CLIENTS = {
       },
       {
         tag: "SDKs · Python & TS/Wasm",
-        name: "EigenScope SDKs (0.2.18) & Registry",
-        detail: "PyPI eigenscope-sdk==0.2.18 and npm @eigenscope/sdk with SHA-256 media helpers.",
+        name: "EigenScope SDKs (0.2.19) & Registry",
+        detail: "PyPI eigenscope-sdk==0.2.19 and npm @eigenscope/sdk with SHA-256 media helpers.",
         href: "https://eigenscope.guardianai.network/registry",
         cta: "Open registry",
       },
@@ -278,18 +278,34 @@ const PRODUCTION_CLIENTS = {
     guideLabel: "RAG defense guide",
     items: [
       {
-        tag: "Production Kit · RAG Gate",
+        tag: "Production Kit · RAG Gate (12 Clients)",
         name: "RAG Production Retrieval Defense Gate Kit",
         detail:
-          "Volatile 300s memory-isolated index worker (/v1/rag/ingest & /v1/rag/retrieve) + Helm templates.",
+          "Volatile 300s index worker + Helm plus 12 native clients: langchain-eigenscope, @eigenscope/langchain, LlamaIndex, Haystack, Spring AI, Semantic Kernel, Dify, n8n, AWS Bedrock KB, Azure AI Search + Copilot Studio, Databricks & Snowflake.",
         href: "https://eigenscope.guardianai.network/downloads/kits/rag-production-gate-kit.zip",
-        cta: "Download kit (.zip)",
+        cta: "Download RAG kit (.zip)",
       },
       {
-        tag: "Productivity Add-ins",
-        name: "Google Workspace & Microsoft 365 Enterprise Add-ins",
+        tag: "Enterprise Java & .NET RAG",
+        name: "Spring AI & Semantic Kernel (Java 17 & C# / .NET 8)",
         detail:
-          "Protect source Docs, Sheets, Gmail and Word knowledge documents before retrieval workflows.",
+          "Maven network.guardianai:eigenscope-spring-ai-rag:0.2.19 and NuGet EigenScope.SemanticKernel clients.",
+        href: "https://eigenscope.guardianai.network/downloads/kits/enterprise-sdks-java-dotnet-kit.zip",
+        cta: "Download SDK kit (.zip)",
+      },
+      {
+        tag: "Productivity · Office & Browsers",
+        name: "M365 Unified (Word, Outlook, Excel), Word & Google Workspace",
+        detail:
+          "Source document protection plus Browser Shield (Chrome, Edge, Firefox & Safari) before retrieval workflows.",
+        href: "https://eigenscope.guardianai.network/downloads/kits/m365-unified-addin.zip",
+        cta: "Download M365 kit (.zip)",
+      },
+      {
+        tag: "Productivity · Workspace & Web",
+        name: "Google Workspace Add-on & Word Add-in (/addin/word)",
+        detail:
+          "Protect Docs, Sheets, Gmail and Word documents with non-destructive redacted copies.",
         href: "https://eigenscope.guardianai.network/downloads/kits/google-workspace-addon.zip",
         cta: "Download Google kit (.zip)",
       },
@@ -360,11 +376,19 @@ const PRODUCTION_CLIENTS = {
     items: [
       {
         tag: "Production Kit · MCP & n8n",
-        name: "@eigenscope/mcp-server (0.2.18) & n8n Workflow Kit",
+        name: "@eigenscope/mcp-server (0.2.19) & n8n Workflow Kit",
         detail:
           "Official stdio/HTTP MCP runtime plus importable Webhook -> decompose -> model -> rehydrate flow.",
         href: "https://eigenscope.guardianai.network/downloads/kits/tool-mcp-automation-kit.zip",
         cta: "Download kit (.zip)",
+      },
+      {
+        tag: "Production Kit · Meta Muse",
+        name: "Meta Muse Custom Connector & Tool Hooks (meta-muse-kit)",
+        detail:
+          "MCP/connector proxy, hook policy checks and fail-closed settings.json schema_version=1.",
+        href: "https://eigenscope.guardianai.network/downloads/kits/meta-muse-kit.zip",
+        cta: "Download Muse kit (.zip)",
       },
       {
         tag: "Production Kit · ITSM & IDEs",
@@ -390,11 +414,19 @@ const PRODUCTION_CLIENTS = {
       },
       {
         tag: "IDE Plugin · VS Code & Pi",
-        name: "EigenScope for VS Code & @eigenscope/pi-firewall (0.2.18)",
+        name: "EigenScope for VS Code & @eigenscope/pi-firewall (0.2.19)",
         detail:
           "3-stage trace inspector and fail-closed Pi coding firewall published on VS Code & Open VSX.",
         href: "https://eigenscope.guardianai.network/downloads/kits/vscode-pi-extension.zip",
         cta: "Download kit (.zip)",
+      },
+      {
+        tag: "IDE Plugin · Meta Muse Code",
+        name: "Meta Muse & Muse Code Kit (meta-muse-kit)",
+        detail:
+          "~/.config/muse/settings.json hooks, skill guardrails and CoT Explorer for Meta Muse Code.",
+        href: "https://eigenscope.guardianai.network/downloads/kits/meta-muse-kit.zip",
+        cta: "Download Muse kit (.zip)",
       },
       {
         tag: "IDE Plugin · JetBrains",
