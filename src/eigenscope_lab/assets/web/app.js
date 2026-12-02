@@ -267,7 +267,8 @@ const PRODUCTION_CLIENTS = {
       {
         tag: "SDKs · Python & TS/Wasm",
         name: "EigenScope SDKs (0.2.19) & Registry",
-        detail: "PyPI eigenscope-sdk==0.2.19 and npm @eigenscope/sdk with SHA-256 media helpers.",
+        detail:
+          "PyPI eigenscope-sdk==0.2.19 and npm @eigenscope/sdk@0.2.19 with SHA-256 media helpers.",
         href: "https://eigenscope.guardianai.network/registry",
         cta: "Open registry",
       },
@@ -281,7 +282,7 @@ const PRODUCTION_CLIENTS = {
         tag: "Production Kit · RAG Gate (12 Clients)",
         name: "RAG Production Retrieval Defense Gate Kit",
         detail:
-          "Volatile 300s index worker + Helm plus 12 native clients: langchain-eigenscope, @eigenscope/langchain, LlamaIndex, Haystack, Spring AI, Semantic Kernel, Dify, n8n, AWS Bedrock KB, Azure AI Search + Copilot Studio, Databricks & Snowflake.",
+          "Volatile 300s index worker + Helm plus 12 native clients: langchain-eigenscope==0.2.19, @eigenscope/langchain@0.2.19, LlamaIndex 0.2.19, Haystack 0.2.19, Spring AI 0.2.19, Semantic Kernel 0.2.19, Dify 0.2.19, n8n-nodes-eigenscope@0.2.22, AWS Bedrock KB 0.2.19, Azure AI Search + Copilot Studio 0.2.19, Databricks & Snowflake 0.2.19.",
         href: "https://eigenscope.guardianai.network/downloads/kits/rag-production-gate-kit.zip",
         cta: "Download RAG kit (.zip)",
       },
@@ -289,7 +290,7 @@ const PRODUCTION_CLIENTS = {
         tag: "Enterprise Java & .NET RAG",
         name: "Spring AI & Semantic Kernel (Java 17 & C# / .NET 8)",
         detail:
-          "Maven network.guardianai:eigenscope-spring-ai-rag:0.2.19 and NuGet EigenScope.SemanticKernel clients.",
+          "Maven network.guardianai:eigenscope-spring-ai-rag:0.2.19 and NuGet EigenScope.SemanticKernel v0.2.19 clients.",
         href: "https://eigenscope.guardianai.network/downloads/kits/enterprise-sdks-java-dotnet-kit.zip",
         cta: "Download SDK kit (.zip)",
       },

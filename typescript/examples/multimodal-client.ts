@@ -255,7 +255,7 @@ export function createMultimodalHttpClient(options: {
         Authorization: `Bearer ${token}`,
         "Content-Type": "application/json; charset=utf-8",
         Accept: "application/json",
-        "User-Agent": "EigenScope-Integration-Lab/0.2.0",
+        "User-Agent": "EigenScope-Integration-Lab/0.3.3",
         "X-OrthoCore-Contract-Version": CONTRACT_VERSION,
         "X-OrthoCore-Request-Id": reqId,
         "X-OrthoCore-Idempotency-Key": `${prefix}-${reqId}`,
@@ -428,7 +428,7 @@ export function createMultimodalHttpClient(options: {
             headers: {
               Authorization: `Bearer ${token}`,
               "Content-Type": "application/json",
-              "User-Agent": "EigenScope-Integration-Lab/0.2.0",
+              "User-Agent": "EigenScope-Integration-Lab/0.3.3",
             },
             body: JSON.stringify({ vault_ticket: ticket }),
             redirect: "error",

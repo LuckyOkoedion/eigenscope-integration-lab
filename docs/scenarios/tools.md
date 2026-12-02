@@ -46,7 +46,7 @@ Sources: [official MCP Python SDK](https://github.com/modelcontextprotocol/pytho
 Protect tool responses, ServiceNow tickets, and enterprise automation pipelines under `UNTRUSTED_TOOL_IPI_FIREWALL`:
 
 - **Product blueprint:** [EigenScope Tool-Result & MCP Firewall Guide](https://eigenscope.guardianai.network/guide/tool-results)
-- **Official `@eigenscope/mcp-server` (0.2.19) & n8n Workflow Kit:** [`tool-mcp-automation-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/tool-mcp-automation-kit.zip) (`npm i @eigenscope/mcp-server@0.2.19`)
+- **Official `@eigenscope/mcp-server` (0.2.19) & n8n (`0.2.22`) Workflow Kit:** [`tool-mcp-automation-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/tool-mcp-automation-kit.zip) (`npm i @eigenscope/mcp-server@0.2.19` · `npm i n8n-nodes-eigenscope@0.2.22`)
 - **Meta Muse Custom / Directory Connector & Muse Code Kit:** [`meta-muse-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/meta-muse-kit.zip)
 - **ServiceNow Scoped ITSM App, JetBrains IDE & MCP Registry `server.json` Kit:** [`jetbrains-servicenow-mcp-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/jetbrains-servicenow-mcp-kit.zip)
 - **Enterprise Java 17 & C# / .NET 8 SDKs:** [`enterprise-sdks-java-dotnet-kit.zip`](https://eigenscope.guardianai.network/downloads/kits/enterprise-sdks-java-dotnet-kit.zip)

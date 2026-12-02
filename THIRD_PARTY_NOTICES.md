@@ -1,6 +1,6 @@
 # Third-party tools and attribution
 
-Dependencies retain their upstream licenses. Most are downloaded from their original distribution channels; the official EigenScope SDKs are preserved byte-for-byte in a [verified snapshot](docs/sdk-snapshots.md). The lockfiles identify exact artifacts and hashes. Engine versions appear in results.
+Dependencies retain their upstream licenses. Most are downloaded from their original distribution channels; the official EigenScope SDKs are pinned to the verified latest release documented in [docs/sdk-snapshots.md](docs/sdk-snapshots.md). The lockfiles identify exact artifacts and hashes. Engine versions appear in results.
 
 | Tool | Role | Upstream |
 |---|---|---|

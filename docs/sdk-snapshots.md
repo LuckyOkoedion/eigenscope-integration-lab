@@ -19,12 +19,20 @@ d6aa41926289f34957203e99e282b5bdc35b8168bc0b739f980ddece047e67c8  eigenscope-pi-
 
 `pyproject.toml` and `uv.lock` enforce the complete SHA-256 of `eigenscope-sdk==0.2.19`. `typescript/package.json` and `typescript/package-lock.json` enforce complete SHA-512 integrity values for `@eigenscope/sdk@0.2.19` and `@eigenscope/orthocore-wasm@0.2.19`. SDK **0.2.19** provides `eigenscope_sdk.connect_model`, `eigenscope_sdk.lab_connector:connect`, `sanitize_oil_gas_production_context`, `sanitize_clinical_phi`, `decompose_6g_ran_intent`, `sanitize_robotics_vla_observation`, `sanitize_tool_output`, RAG ingestion/retrieval/evaluation methods, and multimodal decomposition/rehydration helpers. Model inference uses the separate environment in the [model integration guide](model-integration.md).
 
-Earlier hash-named snapshots remain documented for reproducing prior runs:
+## Verified latest client matrix (`0.3.3` lab baseline)
 
-- [Python 0.2.12](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-python-0.2.12-60693e24) · [TypeScript 0.2.12](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-typescript-0.2.12-260f86e6) · [Wasm 0.2.12](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-wasm-0.2.12-5f88cdec)
-- [Python SDK 0.2.8 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-python-0.2.8-c313c97a) · [TypeScript SDK 0.2.8 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-typescript-0.2.8-b00813e9)
-- [Python SDK 0.2.7 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-python-0.2.7-96b307ab) · [TypeScript SDK 0.2.7 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-typescript-0.2.7-000de10c)
-- Python SDK **0.2.6** (`790d9658...`) · TypeScript SDK **0.2.6** (`acc08d85...`) · Python SDK **0.2.5** (`ac5485b6...`)
-- [Python SDK 0.2.2 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-python-0.2.2-4da938e7) · [TypeScript SDK 0.2.2 snapshot](https://github.com/LuckyOkoedion/eigenscope-integration-lab/releases/tag/sdk-typescript-0.2.2-80b9beda)
+All older pre-latest client packages and snapshot releases are retired. Users are directed exclusively to the verified latest releases below:
+
+| Client / Ecosystem | Pinned Latest Version | Channel |
+| --- | --- | --- |
+| Python SDK & CLI (`eigenscope-sdk`) | `0.2.19` | PyPI / `uv.lock` |
+| TypeScript & Wasm SDKs (`@eigenscope/sdk`, `@eigenscope/orthocore-wasm`) | `0.2.19` | npm / `typescript/package-lock.json` |
+| MCP, CLI & Pi Firewall (`@eigenscope/mcp-server`, `@eigenscope/init`, `@eigenscope/pi-firewall`) | `0.2.19` | npm |
+| RAG Python & JS Clients (`langchain-eigenscope`, `@eigenscope/langchain`, `llama-index-postprocessor-eigenscope`, `eigenscope-haystack`, `eigenscope-dify-plugin`) | `0.2.19` | PyPI / npm / Dify |
+| n8n Verified Community Node (`n8n-nodes-eigenscope`) | `0.2.22` | npm (`npm i n8n-nodes-eigenscope@0.2.22`) |
+| Java 17 & C#/.NET 8 (`network.guardianai:eigenscope-sdk`, `eigenscope-spring-ai-rag`, `EigenScope.Sdk`, `EigenScope.SemanticKernel`) | `0.2.19` | Maven Central / NuGet |
+| IDE Extensions & Browsers (`eigenscope-vscode-pi`, JetBrains, Antigravity, Chrome/Edge/Firefox/Safari) | `0.2.19` | Marketplaces / GitHub Release `v0.2.19` |
+| Microsoft 365 Unified & Word Add-in (`manifest.json`, `manifest.xml`) | `1.0.219` / `1.0.219.0` | Microsoft Partner Center / AppSource |
+| EigenScope Integration Lab (`eigenscope-integration-lab`) | `0.3.3` | GitHub Release `v0.3.3` |
 
 These independent pins make each run's client version reproducible. The configured service is selected separately through `ORTHOCORE_BASE_URL`.
