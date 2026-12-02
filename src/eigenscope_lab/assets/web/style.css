@@ -120,15 +120,11 @@ button:enabled:hover {
   letter-spacing: -0.4px;
 }
 .brand-mark {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: var(--accent);
-  color: var(--surface);
-  font-size: 22px;
-  font-weight: 800;
+  flex-shrink: 0;
 }
 .brand-light {
   font-weight: 450;
