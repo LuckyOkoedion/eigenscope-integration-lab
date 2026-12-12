@@ -17,7 +17,7 @@
     "format:check": "prettier --check . ../src/eigenscope_lab/assets/web"
   },
   "dependencies": {
-    "@eigenscope/sdk": "0.2.19",
+    "@eigenscope/sdk": "0.2.20",
     "@eigenscope/orthocore-wasm": "0.2.19"
   },
   "devDependencies": {
