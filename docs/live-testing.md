@@ -44,6 +44,26 @@ Other case IDs are `coding`, `tool-injection`, `telecom`, `oil-gas`, `healthcare
 
 `--case tools` is an alias for `--case tool-injection`, matching the local `eigenscope-lab run tools` scenario. Both live names run the same SDK workflow and report the canonical `tool-injection` case.
 
+## Standalone CLI & Live Enclave Verification
+
+The integration lab's `uv.lock` test runner remains pinned at `eigenscope-sdk==0.2.19` so locked `uv run --frozen` checks remain byte-reproducible. To exercise the standalone `eigenscope` CLI and live enclave attestation verifier outside the locked runner, install **`eigenscope-sdk==0.2.24`** in an isolated environment or via `uvx`:
+
+```sh
+pip install --upgrade "eigenscope-sdk==0.2.24"
+
+# 1. Verify hardware enclave certificate chain, AMD KDS collateral, and Ed25519 release metadata
+eigenscope verify-enclave --endpoint https://eigenscope.guardianai.network --full-7stage --json
+
+# 2. Decompose -> optional external provider command -> single-use rehydrate + REVOKED_SCRUBBED check
+eigenscope protect --text "Wire transfer $48000 for Alex Rivera acct 4421-9910" --dry-run
+
+# 3. Sparkplug B / Ignition UNS bridge CLI flags
+python3 sparkplug_uns_bridge.py --sample --topic "spBv1.0/PermianBasin/NDATA/Separator-04" --verify-receipt --json
+python3 sparkplug_uns_bridge.py --payload-json '{"wellhead_psi":1420,"operator":"M. Vance","badge":"4481"}' --verify-receipt --json
+```
+
+`--dry-run` executes decompose and ticket lifecycle verification without calling an external LLM provider; pass `--provider-cmd` (using stdin/stdout placeholders) to execute end-to-end decompose -> customer provider -> rehydrate with automatic `REVOKED_SCRUBBED` receipt verification.
+
 ## Automatic zero-tag privacy challenges
 
 Use the opt-in challenge group to test beyond the sample workflows:

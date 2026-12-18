@@ -111,6 +111,22 @@ For exact-answer and automatic privacy coverage beyond the sample workflows, run
 uv run --frozen eigenscope-lab live --case challenges --output results/challenges.json
 ```
 
+## Standalone CLI & Live Enclave Verification
+
+For standalone terminal verification outside the lab's frozen `uv.lock` runner (which remains pinned at `eigenscope-sdk==0.2.19` for reproducible locked scenario runs), install **`eigenscope-sdk==0.2.24`** directly from PyPI:
+
+```sh
+pip install --upgrade "eigenscope-sdk==0.2.24"
+
+# Verify AMD SEV-SNP silicon hardware attestation and Ed25519 snapshot signatures
+eigenscope verify-enclave --endpoint https://eigenscope.guardianai.network --full-7stage --json
+
+# Zero-egress decompose + vault receipt check (`REVOKED_SCRUBBED` on rehydrate/revoke)
+eigenscope protect --text "Operator Jane Doe ssn 123-45-6789" --dry-run
+```
+
+For Ignition / OT Sparkplug B UNS inspection, use `sparkplug_uns_bridge.py` CLI flags (`--topic`, `--sample`, `--payload-json`, `--verify-receipt`, `--json`). See [Live Testing](docs/live-testing.md#standalone-cli--live-enclave-verification) for full examples.
+
 ## Validate model-runtime integration
 
 For teams operating their own models, the [model matrix runner](docs/model-integration.md) exercises real causal-model inference, automatic profile preparation and reuse through the SDK connector, and baseline versus integrated generation latency. Use natural prompts to evaluate sensitive-value removal, public-value preservation and output structure alongside independent activation checks and p50/p95/p99 measurements.
