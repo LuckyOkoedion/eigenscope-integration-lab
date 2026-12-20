@@ -16,6 +16,13 @@ An open-source companion to [EigenScope](https://eigenscope.guardianai.network/)
 | Test automatic model profiles and inference latency | Follow the [model integration guide](docs/model-integration.md) with your checkpoints and SDK connector |
 | Discuss a tailored deployment or industry pilot | Visit [Sponsored R&D](https://eigenscope.guardianai.network/sponsored-rd) or [contact Guardian AI](https://guardianai.network/contact) |
 
+## Walkthrough Video (24 min)
+
+Watch the full EigenScope enterprise security walkthrough — including Snowflake Snowsight SQL & Cortex Search RAG, Ignition 8.1 SCADA & Sparkplug B UNS, VS Code & Antigravity Plugin CLI, Chrome & Edge extensions, Word Online, Google Docs, FinTech M&A wire gating, Healthcare HIPAA multimodal, [all 11 Integration Lab scenarios (11:21)](https://www.youtube.com/watch?v=ut1hO0b-4K0&t=681s), AMD SEV-SNP silicon attestation, and zero-egress VPC sidecar verification:
+
+- **Full Walkthrough:** https://www.youtube.com/watch?v=ut1hO0b-4K0
+- **Security & Verification Portal:** https://eigenscope.guardianai.network/security
+
 ## Run the local lab
 
 Install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/), then run these commands in a terminal:
